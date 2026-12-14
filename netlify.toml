@@ -1,0 +1,7 @@
+# The site is a plain static HTML site (no framework, no package manager).
+# The repository stores it as ZIP archives, so the build unpacks the most
+# recent one (with the Telegram channel button) and publishes its
+# rxm_website folder, which contains index.html, robots.txt and assets/.
+[build]
+  command = "rm -rf _site && unzip -q -o RXM_sayt_telegram_kanal_knopkasi_bilan.zip -d _site"
+  publish = "_site/rxm_website"
